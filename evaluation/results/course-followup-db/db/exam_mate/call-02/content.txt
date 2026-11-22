@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "question_index": 1,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查‘关系模式’与‘关系实例’的定义区分，授权资料src-db-c1-p1明确定义：关系模式描述关系名、属性和约束（结构），关系实例是某时刻符合该模式的元组集合（数据）。选项B完全匹配；A、C、D均颠倒或歪曲该核心区分。"
+    },
+    {
+      "question_index": 2,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查候选键的‘极小性’——即删去任一属性后不再唯一标识元组。已知{A,B}和{B,C}均为候选键，则A单独不能唯一（否则{A,B}不极小），C单独不能唯一，且B单独也不能唯一（否则{A,B}或{B,C}中任一可缩减）。故删除B后{A}和{C}均失效，恰体现极小性。B正确；A错在混淆超键与候选键；C错在由B在两个候选键中出现不能推出B单独是键；D引入未定义属性D且逻辑错误。"
+    },
+    {
+      "question_index": 3,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查选择与投影运算的语义。依据src-db-c1-p4：选择按谓词筛选元组，不改变属性集；src-db-c1-p5：投影保留指定属性，集合语义下重复元组合并。B正确指出选择不影响投影已确定的属性集合。A错（运算不覆盖原模式）；C前提不保（题干未给定两元组在A,C上相同，故‘合并为一个’属无据推断）；D错（投影无键要求）。B是唯一无条件成立且符合资料的陈述。"
+    },
+    {
+      "question_index": 4,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "C",
+      "reason": "题干考查原子性与持久性的概念区分及其实现机制。src-db-c2-p1明确原子性需‘撤销相关影响’（undo），src-db-c2-p3明确持久性要求提交结果在故障恢复后仍保留（依赖redo）。C项准确对应二者机制；A颠倒定义；B将隔离性特征（中间状态可见性）误归原子性；D错误声称二者可替代，违背ACID各特性独立性。"
+    }
+  ]
+}

@@ -1,0 +1,388 @@
+{
+  "method": "exam_mate",
+  "course": "ds",
+  "requested_questions": 4,
+  "request_timeout_seconds": 55,
+  "status": "COMPLETED",
+  "questions": [
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "关于顺序表和单链表的访问与插入操作，下列叙述中正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "顺序表按已知下标访问为 O(1)，在表首插入也为 O(1)；单链表在已知前驱时插入新节点需 O(n) 时间。"
+        },
+        {
+          "key": "B",
+          "text": "顺序表按已知下标访问为 O(1)，但在表首插入通常需移动所有已有元素，时间复杂度为 O(n)；单链表在已知前驱时插入只需修改常数个引用，时间复杂度为 O(1)。"
+        },
+        {
+          "key": "C",
+          "text": "顺序表和单链表均支持 O(1) 下标访问；单链表在任意位置插入都只需修改两个指针，故均为 O(1)。"
+        },
+        {
+          "key": "D",
+          "text": "顺序表在表尾插入为 O(1)，但表首插入为 O(n)；单链表即使已知前驱，插入仍需遍历查找前驱，故为 O(n)。"
+        }
+      ],
+      "topic_ids": [
+        "ds-c1-p1",
+        "ds-c1-p2"
+      ],
+      "source_ids": [
+        "src-ds-c1-p1",
+        "src-ds-c1-p2"
+      ],
+      "answer": "B",
+      "explanation": "根据授权资料：顺序表用连续单元保存元素，按已知下标访问为 O(1)；但在表首插入需将全部已有元素后移，故为 O(n)。单链表节点含数据与后继引用，已知前驱时仅需修改前驱的 next 和新节点的 next（常数次操作），故插入为 O(1)。选项 A 错误地认为顺序表表首插入为 O(1)；C 错误声称单链表支持 O(1) 下标访问（实际需遍历）；D 错误认为单链表已知前驱仍需遍历。",
+      "conditions": [],
+      "solution_steps": [],
+      "id": "13f40225-fa35-494d-9018-92e60a7ad449",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查顺序表与单链表的访问/插入时间复杂度。授权资料src-ds-c1-p1明确‘按已知下标访问为O(1)，表首插入通常要移动已有元素’；src-ds-c1-p2明确‘已知前驱时，可通过改变常数个引用插入’。选项B完全匹配：顺序表表首插入O(n)，单链表已知前驱插入O(1)。A错在顺序表表首插入O(1)；C错在单链表不支持O(1)下标访问；D错在单链表已知前驱无需遍历。所有错误点均被资料直接否定。"
+      }
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "在图的两种常用存储结构中，邻接矩阵与邻接表相比，以下哪项描述最准确？",
+      "options": [
+        {
+          "key": "A",
+          "text": "邻接矩阵空间复杂度为 O(V+E)，适合稀疏图；邻接表空间为 O(V²)，适合稠密图。"
+        },
+        {
+          "key": "B",
+          "text": "邻接矩阵可直接索引判断任意两顶点间是否存在边，时间复杂度为 O(1)；邻接表枚举某顶点的所有出边需遍历其邻居列表，总空间为 O(V+E)。"
+        },
+        {
+          "key": "C",
+          "text": "邻接矩阵和邻接表均能以 O(1) 时间完成任意顶点对的连通性查询，但邻接表在 BFS 遍历时效率更低。"
+        },
+        {
+          "key": "D",
+          "text": "邻接表无法支持广度优先搜索，因其不保存顶点间显式连接关系；而邻接矩阵天然适配 BFS，无需额外队列结构。"
+        }
+      ],
+      "topic_ids": [
+        "ds-c3-p1",
+        "ds-c3-p2",
+        "ds-c3-p3"
+      ],
+      "source_ids": [
+        "src-ds-c3-p1",
+        "src-ds-c3-p2",
+        "src-ds-c3-p3"
+      ],
+      "answer": "B",
+      "explanation": "依据资料：邻接矩阵占 O(V²) 空间，检查指定两顶点间是否存在边可直接索引，为 O(1)；邻接表总空间为 O(V+E)，枚举某顶点出边只需遍历其对应链表；BFS 使用队列按层扩展，邻接表完全支持（且是标准实现方式）。A 错误颠倒了空间复杂度；C 错误声称邻接表也能 O(1) 查询任意边（实际需遍历）；D 完全错误——邻接表是 BFS 的常用且高效存储结构。",
+      "conditions": [],
+      "solution_steps": [],
+      "id": "b35a11fa-761d-4c73-8a9c-954fead72adf",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查邻接矩阵与邻接表的核心特性。src-ds-c3-p1指出‘检查指定两个顶点间是否存在边可直接索引’（即O(1)）；src-ds-c3-p2指出‘总空间为O(V+E)，枚举某顶点出边只需遍历对应列表’；src-ds-c3-p3隐含邻接表支持BFS（因BFS标准实现即基于邻接表+队列）。选项B准确复述前两点，且未错误否定邻接表对BFS的支持。A颠倒空间复杂度；C错误声称邻接表能O(1)查任意边；D完全违背资料中邻接表是BFS常用结构的事实。"
+      }
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "关于二叉树及其遍历，下列叙述中正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "二叉树中每个结点必须恰好有两个子结点，否则不是二叉树。"
+        },
+        {
+          "key": "B",
+          "text": "中序遍历二叉搜索树（无重复键）所得序列一定是严格递增的。"
+        },
+        {
+          "key": "C",
+          "text": "AVL 树只要求根结点的左右子树高度差不超过 1，其余结点可任意。"
+        },
+        {
+          "key": "D",
+          "text": "中序遍历的访问顺序是‘根→左子树→右子树’。"
+        }
+      ],
+      "topic_ids": [
+        "ds-c2-p1",
+        "ds-c2-p2",
+        "ds-ref-p4"
+      ],
+      "source_ids": [
+        "src-ds-c2-p1",
+        "src-ds-c2-p2",
+        "src-ds-ref-p4"
+      ],
+      "answer": "B",
+      "explanation": "根据授权资料：① ds-c2-p1 明确指出‘每个结点最多有两个子结点，左右子树位置有区别’，故 A 错误（‘必须恰好两个’违背‘最多两个’）；② ds-c2-p2 指出‘对无重复键的二叉搜索树，中序遍历给出递增键序列’，‘递增’即严格递增，B 正确；③ ds-ref-p4 强调‘每个结点的两侧子树高度差至多为一’，C 错误（要求所有结点，非仅根）；④ ds-c2-p2 定义中序为‘左子树、根、右子树’，D 错误（混淆为先序）。",
+      "conditions": [
+        "题目考查二叉树基本定义、中序遍历性质及 AVL 树平衡条件"
+      ],
+      "solution_steps": [
+        "依据 ds-c2-p1 判断二叉树子结点数量约束；",
+        "依据 ds-c2-p2 验证中序遍历与二叉搜索树键序关系；",
+        "依据 ds-ref-p4 核查 AVL 树平衡的全局性要求；",
+        "逐项排除错误选项，确认 B 符合全部授权引文。"
+      ],
+      "id": "a927dacb-c088-46d0-9aad-2d2e2bf2c3fb",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "A错误：ds-c2-p1明确定义‘最多两个子结点’，‘必须恰好两个’过度限制；B正确：ds-c2-p2明确指出无重复键的二叉搜索树中序遍历给出‘递增键序列’，在离散键值下即严格递增；C错误：ds-ref-p4强调‘每个结点’的子树高度差至多为一，非仅根；D错误：ds-c2-p2明确定义中序为‘左子树、根、右子树’，而非‘根→左→右’（那是先序）。四选项互异，仅B完全符合授权引文。"
+      }
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "循环队列采用‘预留一个空槽’判别队满的方式。设容量为 n，首指针为 front，尾指针为 rear（指向下一个待入队位置），则队满的判定条件是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "(rear + 1) % n == front"
+        },
+        {
+          "key": "B",
+          "text": "rear == front"
+        },
+        {
+          "key": "C",
+          "text": "(rear - 1 + n) % n == front"
+        },
+        {
+          "key": "D",
+          "text": "rear == (front + n - 1) % n"
+        }
+      ],
+      "topic_ids": [
+        "ds-c1-p4",
+        "ds-c1-p5"
+      ],
+      "source_ids": [
+        "src-ds-c1-p4",
+        "src-ds-c1-p5"
+      ],
+      "answer": "A",
+      "explanation": "资料原文：‘预留一个空槽时，尾指针前进一步等于首指针表示队满’。rear 指向下一个待入队位置，故‘尾指针前进一步’即 (rear + 1) % n；该值等于 front 时，说明再入队将覆盖 front 位置（即队首），故队满。B 是队空条件；C 表示 rear 前一步等于 front（即 rear 在 front 后一位），非满；D 无对应定义依据。",
+      "conditions": [
+        "循环队列容量为 n，采用预留一个空槽法判满"
+      ],
+      "solution_steps": [],
+      "id": "c16d4de8-d836-48ae-ac86-dfd69886adf6",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查循环队列满判定条件。src-ds-c1-p5原文：‘预留一个空槽时，尾指针前进一步等于首指针表示队满’。rear指向下一个待入队位置，故‘前进一步’即(rear + 1) % n；该值等于front即队满。选项A完全对应。B是队空条件（front == rear）；C等价于rear == (front + 1) % n，表示队中仅1个元素；D无资料依据且逻辑不符。条件‘预留一个空槽’已明确给出，资料定义完备。"
+      }
+    }
+  ],
+  "model": "qwen-plus-2025-12-01",
+  "generator_report": {
+    "policy_version": 4,
+    "round": 1,
+    "max_repair_rounds": 1,
+    "accepted_count": 4,
+    "total": 4,
+    "issues": [],
+    "selection": {
+      "candidate_count": 4,
+      "reviewed_count": 3,
+      "rejected_count": 0,
+      "selected_count": 3,
+      "weak_model_recommended": false
+    },
+    "delivery_status": "COMPLETED",
+    "initial_candidate_issues": [
+      {
+        "question_index": 3,
+        "code": "PRACTICE_OUTPUT_SOURCE_INVALID",
+        "categories": [
+          "SCOPE"
+        ]
+      }
+    ],
+    "scope_rejected_identities": [],
+    "events": [
+      {
+        "event": "GENERATION_STARTED",
+        "round": 0,
+        "stage": "GENERATION",
+        "accepted_count": 0
+      },
+      {
+        "event": "REVIEW_STARTED",
+        "round": 0,
+        "stage": "REVIEW",
+        "accepted_count": 0
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 0,
+        "stage": null,
+        "accepted_count": 3,
+        "issues": [
+          {
+            "question_index": 3,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          }
+        ]
+      },
+      {
+        "event": "REPAIR_STARTED",
+        "round": 1,
+        "stage": "REPAIR_1",
+        "accepted_count": 3
+      },
+      {
+        "event": "REVIEW_STARTED",
+        "round": 1,
+        "stage": "REVIEW_1",
+        "accepted_count": 3
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 1,
+        "stage": null,
+        "accepted_count": 4,
+        "issues": []
+      },
+      {
+        "event": "COMPLETE",
+        "round": 1,
+        "stage": null,
+        "accepted_count": 4
+      }
+    ],
+    "usage": {
+      "calls": [
+        {
+          "stage": "GENERATION",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3284,
+          "completion_tokens": 1809,
+          "total_tokens": 5093,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.006245",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REVIEW",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3801,
+          "completion_tokens": 648,
+          "total_tokens": 4449,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.004337",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REPAIR_1",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3315,
+          "completion_tokens": 574,
+          "total_tokens": 3889,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.003800",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REVIEW_1",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3151,
+          "completion_tokens": 221,
+          "total_tokens": 3372,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.002963",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        }
+      ],
+      "request_count": 4,
+      "prompt_tokens": 13551,
+      "completion_tokens": 3252,
+      "total_tokens": 16803,
+      "reasoning_tokens": 0,
+      "estimated_cost_cny": "0.017345",
+      "billing_is_actual": false,
+      "cost_status": "ESTIMATED"
+    },
+    "last_error_code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH"
+  },
+  "calls": [
+    {
+      "call": 1,
+      "prompt_tokens": 3284,
+      "completion_tokens": 1809,
+      "status": "RESPONDED",
+      "elapsed_seconds": 42.329,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 2,
+      "prompt_tokens": 3801,
+      "completion_tokens": 648,
+      "status": "RESPONDED",
+      "elapsed_seconds": 15.453,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 3,
+      "prompt_tokens": 3315,
+      "completion_tokens": 574,
+      "status": "RESPONDED",
+      "elapsed_seconds": 13.781,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 4,
+      "prompt_tokens": 3151,
+      "completion_tokens": 221,
+      "status": "RESPONDED",
+      "elapsed_seconds": 6.047,
+      "finish_reason": "stop"
+    }
+  ],
+  "elapsed_seconds": 77.625
+}

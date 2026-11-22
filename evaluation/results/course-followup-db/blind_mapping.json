@@ -1,0 +1,42 @@
+[
+  {
+    "item_id": "Q001",
+    "method": "exam_mate",
+    "course": "db",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q002",
+    "method": "exam_mate",
+    "course": "db",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q003",
+    "method": "exam_mate",
+    "course": "db",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q004",
+    "method": "exam_mate",
+    "course": "db",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  }
+]

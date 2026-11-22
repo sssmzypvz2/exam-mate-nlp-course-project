@@ -1,0 +1,369 @@
+{
+  "method": "exam_mate",
+  "course": "db",
+  "requested_questions": 4,
+  "request_timeout_seconds": 55,
+  "status": "COMPLETED",
+  "questions": [
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "设关系R(A, B, C)中，属性集{A, B}和{B, C}均为候选键。下列关于候选键性质的陈述中，正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "{A, B, C}也是候选键，因其包含全部属性且能唯一标识元组。"
+        },
+        {
+          "key": "B",
+          "text": "若删除B，则{A}和{C}均不能保证唯一性，这说明候选键的‘极小性’已被满足。"
+        },
+        {
+          "key": "C",
+          "text": "由于{A, B}和{B, C}都是候选键，B必为超键，因此B单独可作为候选键。"
+        },
+        {
+          "key": "D",
+          "text": "候选键必须包含主属性，但允许包含非主属性；因此{A, B, D}（D为新增属性）仍可能是候选键。"
+        }
+      ],
+      "topic_ids": [
+        "db-c1-p2"
+      ],
+      "source_ids": [
+        "src-db-c1-p2"
+      ],
+      "answer": "B",
+      "explanation": "候选键定义强调‘极小性’：删去任一组成属性后不再能唯一标识元组。题干给出{A,B}和{B,C}均为候选键，意味着单独A或单独B不能唯一标识（否则{A,B}不极小），单独B或单独C也不能（否则{B,C}不极小），故删除B后{A}和{C}均失效，正体现极小性。A错误——超键不等于候选键；C错误——B单独未必唯一；D引入未定义属性D，且混淆候选键与超键概念。",
+      "conditions": [],
+      "solution_steps": [],
+      "id": "5c1c6798-caab-4c7c-a979-6210de58d8c7",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查候选键的‘极小性’——即删去任一属性后不再唯一标识元组。已知{A,B}和{B,C}均为候选键，则A单独不能唯一（否则{A,B}不极小），C单独不能唯一，且B单独也不能唯一（否则{A,B}或{B,C}中任一可缩减）。故删除B后{A}和{C}均失效，恰体现极小性。B正确；A错在混淆超键与候选键；C错在由B在两个候选键中出现不能推出B单独是键；D引入未定义属性D且逻辑错误。"
+      }
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "事务的ACID特性中，关于原子性（Atomicity）与持久性（Durability）的区分，以下表述准确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "原子性确保事务提交后结果永久保存；持久性确保事务内部操作要么全做要么全不做。"
+        },
+        {
+          "key": "B",
+          "text": "原子性关注事务执行过程中的中间状态可见性，持久性关注故障恢复后数据是否可找回。"
+        },
+        {
+          "key": "C",
+          "text": "原子性通过撤销（undo）机制保障失败事务的回滚；持久性通过重做（redo）机制保障已提交事务的结果留存。"
+        },
+        {
+          "key": "D",
+          "text": "原子性和持久性都依赖于日志技术实现，因此二者在概念上可以相互替代。"
+        }
+      ],
+      "topic_ids": [
+        "db-c2-p1",
+        "db-c2-p3"
+      ],
+      "source_ids": [
+        "src-db-c2-p1",
+        "src-db-c2-p3"
+      ],
+      "answer": "C",
+      "explanation": "原子性定义为‘全部生效或全部不生效’，失败需撤销影响（undo）；持久性定义为‘提交后结果在故障和恢复后仍保留’，依赖redo保障。C项准确对应两特性的机制实现逻辑。A项将二者定义颠倒；B项将隔离性（isolation）特征误归原子性；D项混淆概念独立性——ACID四者不可替代。",
+      "conditions": [],
+      "solution_steps": [],
+      "id": "a0f06adf-55fe-4ed1-97d8-8b1c519578e2",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查原子性与持久性的概念区分及其实现机制。src-db-c2-p1明确原子性需‘撤销相关影响’（undo），src-db-c2-p3明确持久性要求提交结果在故障恢复后仍保留（依赖redo）。C项准确对应二者机制；A颠倒定义；B将隔离性特征（中间状态可见性）误归原子性；D错误声称二者可替代，违背ACID各特性独立性。"
+      }
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "在关系模型中，关于‘关系模式’与‘关系实例’的描述，以下哪一项是正确的？",
+      "options": [
+        {
+          "key": "A",
+          "text": "关系模式是某一时刻数据库中实际存储的数据集合，而关系实例是其结构定义。"
+        },
+        {
+          "key": "B",
+          "text": "关系模式定义了关系名、属性名及完整性约束；关系实例是符合该模式的某一时刻的具体元组集合。"
+        },
+        {
+          "key": "C",
+          "text": "关系模式随数据更新而动态变化，关系实例则保持结构稳定不变。"
+        },
+        {
+          "key": "D",
+          "text": "关系模式仅包含属性名，不涉及约束；关系实例才体现主键、外键等语义。"
+        }
+      ],
+      "topic_ids": [
+        "db-c1-p1"
+      ],
+      "source_ids": [
+        "src-db-c1-p1"
+      ],
+      "answer": "B",
+      "explanation": "根据授权资料，关系模式描述关系名、属性和约束，是静态的结构定义；关系实例是某时刻满足该模式的实际元组集合，具有时变性。选项B准确复现原文定义，其余选项均与‘关系模式描述结构、实例体现数据’这一核心区分相悖。",
+      "conditions": [],
+      "solution_steps": [],
+      "id": "90a8abd6-4da7-4a90-8d8a-15af191a1bae",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查‘关系模式’与‘关系实例’的定义区分，授权资料src-db-c1-p1明确定义：关系模式描述关系名、属性和约束（结构），关系实例是某时刻符合该模式的元组集合（数据）。选项B完全匹配；A、C、D均颠倒或歪曲该核心区分。"
+      }
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "事务的ACID特性中，关于原子性（Atomicity）、持久性（Durability）和隔离性（Isolation）三者的作用范围与保障时机，以下哪项描述完全符合课程资料定义？",
+      "options": [
+        {
+          "key": "A",
+          "text": "原子性关注单个事务内部操作的全有或全无；隔离性约束多个并发事务间可见的中间状态；持久性保证已提交事务的结果在系统故障后仍可恢复并保持。"
+        },
+        {
+          "key": "B",
+          "text": "原子性确保事务结果永久存储于磁盘；隔离性要求事务执行期间禁止其他事务访问其数据；持久性仅在无故障时生效。"
+        },
+        {
+          "key": "C",
+          "text": "原子性与隔离性均针对并发场景设计；持久性等价于事务日志写入完成；三者均可由应用程序逻辑完全实现。"
+        },
+        {
+          "key": "D",
+          "text": "原子性允许部分语句成功提交；隔离性默认提供串行化效果；持久性依赖用户手动备份实现。"
+        }
+      ],
+      "topic_ids": [
+        "db-c2-p1",
+        "db-c2-p3",
+        "db-ref-p4"
+      ],
+      "source_ids": [
+        "src-db-c2-p1",
+        "src-db-c2-p3",
+        "src-db-ref-p4"
+      ],
+      "answer": "A",
+      "explanation": "根据授权资料：原子性强调‘事务操作全部生效或者全部不生效’（src-db-c2-p1），属单事务内部一致性保障；隔离性明确定义为‘约束同时执行的事务可以看到哪些中间状态’（src-db-ref-p4），属多事务并发控制范畴；持久性明确要求‘事务提交以后，其结果应在随后规定的故障和恢复过程下仍然保留’（src-db-c2-p3），即具备抗故障能力。选项B、C、D均存在与原文直接矛盾的表述（如B将原子性混同于持久性，C错误扩大隔离性默认强度，D否定原子性核心要求），故仅A完全符合定义。",
+      "conditions": [
+        "需准确区分ACID各特性的作用对象（单事务 vs 多事务）、保障目标（执行完整性 vs 状态可见性 vs 故障后存续性）及资料原文措辞"
+      ],
+      "solution_steps": [
+        "第一步：逐条对照三个知识点原文——原子性（全有/全无）、持久性（故障后仍保留）、隔离性（约束并发可见状态）；第二步：排除所有与任一原文关键词冲突的选项（如‘部分成功’‘默认串行化’‘依赖手动备份’），确认A项每一分句均有且仅有对应原文支撑。"
+      ],
+      "id": "eaa7c31e-0537-451d-aad0-29feb972bcd5",
+      "verification": {
+        "status": "MODEL_REVIEWED",
+        "method": "SECOND_MODEL_REQUEST",
+        "human_verified": false,
+        "formal_proof_verified": false,
+        "scope_supported": true,
+        "note": "已做独立模型复核，未经人工核验",
+        "review_reason": "题干考查原子性（src-db-c2-p1）、持久性（src-db-c2-p3）和隔离性（src-db-ref-p4）三者的定义边界。A项：'原子性关注单个事务内部操作的全有或全无'对应原文'全部生效或者全部不生效'；'隔离性约束多个并发事务间可见的中间状态'与'约束同时执行的事务可以看到哪些中间状态'完全一致；'持久性保证已提交事务的结果在系统故障后仍可恢复并保持'精准转述'事务提交以后，其结果应在随后规定的故障和恢复过程下仍然保留'。B项错将原子性等同于持久性（'永久存储于磁盘'）；C项错误称'原子性与隔离性均针对并发场景'（原子性是单事务属性），且'持久性等价于日志写入'未被资料支持；D项'允许部分成功'直接否定原子性定义。所有判断均有且仅有授权引文支撑，scope_supported成立。"
+      }
+    }
+  ],
+  "model": "qwen-plus-2025-12-01",
+  "generator_report": {
+    "policy_version": 4,
+    "round": 1,
+    "max_repair_rounds": 1,
+    "accepted_count": 4,
+    "total": 4,
+    "issues": [],
+    "selection": {
+      "candidate_count": 4,
+      "reviewed_count": 4,
+      "rejected_count": 0,
+      "selected_count": 3,
+      "weak_model_recommended": false
+    },
+    "delivery_status": "COMPLETED",
+    "initial_candidate_issues": [],
+    "scope_rejected_identities": [],
+    "events": [
+      {
+        "event": "GENERATION_STARTED",
+        "round": 0,
+        "stage": "GENERATION",
+        "accepted_count": 0
+      },
+      {
+        "event": "REVIEW_STARTED",
+        "round": 0,
+        "stage": "REVIEW",
+        "accepted_count": 0
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 0,
+        "stage": null,
+        "accepted_count": 3,
+        "issues": [
+          {
+            "question_index": 4,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          }
+        ]
+      },
+      {
+        "event": "REPAIR_STARTED",
+        "round": 1,
+        "stage": "REPAIR_1",
+        "accepted_count": 3
+      },
+      {
+        "event": "REVIEW_STARTED",
+        "round": 1,
+        "stage": "REVIEW_1",
+        "accepted_count": 3
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 1,
+        "stage": null,
+        "accepted_count": 4,
+        "issues": []
+      },
+      {
+        "event": "COMPLETE",
+        "round": 1,
+        "stage": null,
+        "accepted_count": 4
+      }
+    ],
+    "usage": {
+      "calls": [
+        {
+          "stage": "GENERATION",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 2743,
+          "completion_tokens": 1633,
+          "total_tokens": 4376,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.005460",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REVIEW",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3477,
+          "completion_tokens": 711,
+          "total_tokens": 4188,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.004204",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REPAIR_1",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 2787,
+          "completion_tokens": 647,
+          "total_tokens": 3434,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.003524",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REVIEW_1",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 2698,
+          "completion_tokens": 298,
+          "total_tokens": 2996,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.002754",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        }
+      ],
+      "request_count": 4,
+      "prompt_tokens": 11705,
+      "completion_tokens": 3289,
+      "total_tokens": 14994,
+      "reasoning_tokens": 0,
+      "estimated_cost_cny": "0.015942",
+      "billing_is_actual": false,
+      "cost_status": "ESTIMATED"
+    },
+    "last_error_code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH"
+  },
+  "calls": [
+    {
+      "call": 1,
+      "prompt_tokens": 2743,
+      "completion_tokens": 1633,
+      "status": "RESPONDED",
+      "elapsed_seconds": 38.375,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 2,
+      "prompt_tokens": 3477,
+      "completion_tokens": 711,
+      "status": "RESPONDED",
+      "elapsed_seconds": 16.766,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 3,
+      "prompt_tokens": 2787,
+      "completion_tokens": 647,
+      "status": "RESPONDED",
+      "elapsed_seconds": 15.344,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 4,
+      "prompt_tokens": 2698,
+      "completion_tokens": 298,
+      "status": "RESPONDED",
+      "elapsed_seconds": 7.625,
+      "finish_reason": "stop"
+    }
+  ],
+  "elapsed_seconds": 78.125
+}

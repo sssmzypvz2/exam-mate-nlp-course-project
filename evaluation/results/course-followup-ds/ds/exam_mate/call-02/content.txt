@@ -1,0 +1,34 @@
+{
+  "checks": [
+    {
+      "question_index": 1,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查顺序表与单链表的访问/插入时间复杂度。授权资料src-ds-c1-p1明确‘按已知下标访问为O(1)，表首插入通常要移动已有元素’；src-ds-c1-p2明确‘已知前驱时，可通过改变常数个引用插入’。选项B完全匹配：顺序表表首插入O(n)，单链表已知前驱插入O(1)。A错在顺序表表首插入O(1)；C错在单链表不支持O(1)下标访问；D错在单链表已知前驱无需遍历。所有错误点均被资料直接否定。"
+    },
+    {
+      "question_index": 2,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查邻接矩阵与邻接表的核心特性。src-ds-c3-p1指出‘检查指定两个顶点间是否存在边可直接索引’（即O(1)）；src-ds-c3-p2指出‘总空间为O(V+E)，枚举某顶点出边只需遍历对应列表’；src-ds-c3-p3隐含邻接表支持BFS（因BFS标准实现即基于邻接表+队列）。选项B准确复述前两点，且未错误否定邻接表对BFS的支持。A颠倒空间复杂度；C错误声称邻接表能O(1)查任意边；D完全违背资料中邻接表是BFS常用结构的事实。"
+    },
+    {
+      "question_index": 3,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "A",
+      "reason": "题干考查循环队列满判定条件。src-ds-c1-p5原文：‘预留一个空槽时，尾指针前进一步等于首指针表示队满’。rear指向下一个待入队位置，故‘前进一步’即(rear + 1) % n；该值等于front即队满。选项A完全对应。B是队空条件（front == rear）；C等价于rear == (front + 1) % n，表示队中仅1个元素；D无资料依据且逻辑不符。条件‘预留一个空槽’已明确给出，资料定义完备。"
+    }
+  ]
+}

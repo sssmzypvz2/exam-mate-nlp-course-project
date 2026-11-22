@@ -6,7 +6,9 @@
 
 [ACL 系统论文](docs/system-paper.pdf) · [期末答辩 PPT](docs/defense.pptx) · [答辩预录](docs/defense.mp4) · [对照实验与复现](evaluation/README.md) · [自制试用资料](samples/data-structures/README.md)
 
-答辩预录使用普通话合成配音，稿件附在 PPT 备注。当前评估包含工程测试、三门自制课程的固定答复回放与 36 个试题请求槽位的小规模百炼对照。三位真实用户试用及据此改进的记录待补。
+答辩预录使用普通话合成配音，稿件附在 PPT 备注。当前评估包含工程测试、三门自制课程的固定答复回放与 36 个试题请求槽位的小规模百炼对照。据项目组织者汇总，3 位真实用户实际操作，3 位均完成试题生成。试用只统计了这一任务终点。
+
+课程定稿修订了首轮备用题数量判定。数据结构与数据库两项先导失败样例用同样的题量和单次超时复跑，各交付 4/4 道题。[复跑记录](evaluation/results/course-followup-summary.json)与主对照分开归档。
 
 ## 快速查看界面
 
@@ -73,7 +75,7 @@ pnpm build
 | `evaluation` | 课程实验数据、方法与结果 |
 | `docs` | 系统论文和课程交付资料 |
 
-课程版在本机空白 PostgreSQL 16.15 与 pgvector 上完成初始化，API、Worker 启动检查通过。后端完整测试 812 项通过，前端 268 项通过，TypeScript 检查和生产构建通过。容器编排提供独立启动入口，Docker 整套启动需要在具备 Docker 的机器上复验。
+基线版本在本机空白 PostgreSQL 16.15 与 pgvector 上完成初始化，API、Worker 启动检查通过。后端完整测试 812 项通过，前端 268 项通过，TypeScript 检查和生产构建通过。课程定稿在此基础上通过 190 项出题相关回归。容器编排提供独立启动入口，Docker 整套启动需要在具备 Docker 的机器上复验。
 
 ## 重新编译系统论文
 

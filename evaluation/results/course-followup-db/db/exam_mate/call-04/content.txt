@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "question_index": 1,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "A",
+      "reason": "题干考查原子性（src-db-c2-p1）、持久性（src-db-c2-p3）和隔离性（src-db-ref-p4）三者的定义边界。A项：'原子性关注单个事务内部操作的全有或全无'对应原文'全部生效或者全部不生效'；'隔离性约束多个并发事务间可见的中间状态'与'约束同时执行的事务可以看到哪些中间状态'完全一致；'持久性保证已提交事务的结果在系统故障后仍可恢复并保持'精准转述'事务提交以后，其结果应在随后规定的故障和恢复过程下仍然保留'。B项错将原子性等同于持久性（'永久存储于磁盘'）；C项错误称'原子性与隔离性均针对并发场景'（原子性是单事务属性），且'持久性等价于日志写入'未被资料支持；D项'允许部分成功'直接否定原子性定义。所有判断均有且仅有授权引文支撑，scope_supported成立。"
+    }
+  ]
+}

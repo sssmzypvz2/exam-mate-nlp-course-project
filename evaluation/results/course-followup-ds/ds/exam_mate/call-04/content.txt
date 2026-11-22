@@ -1,0 +1,14 @@
+{
+  "checks": [
+    {
+      "question_index": 1,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "A错误：ds-c2-p1明确定义‘最多两个子结点’，‘必须恰好两个’过度限制；B正确：ds-c2-p2明确指出无重复键的二叉搜索树中序遍历给出‘递增键序列’，在离散键值下即严格递增；C错误：ds-ref-p4强调‘每个结点’的子树高度差至多为一，非仅根；D错误：ds-c2-p2明确定义中序为‘左子树、根、右子树’，而非‘根→左→右’（那是先序）。四选项互异，仅B完全符合授权引文。"
+    }
+  ]
+}

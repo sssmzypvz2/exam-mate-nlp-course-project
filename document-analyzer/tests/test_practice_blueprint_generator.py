@@ -109,6 +109,40 @@ def test_reversed_initial_candidates_are_reordered_without_extra_model_calls(pay
     assert len(client.requests) == 2
 
 
+def test_first_round_without_spare_candidate_can_complete_after_review(payload, paper, tier, cfg):
+    payload, paper = planned(payload, paper)
+    expected = deepcopy(paper["questions"])
+    paper["questions"].reverse()
+    client = FakeClient([response(json.dumps(paper)), response(json.dumps(review_for(2)))])
+
+    result = gen.generate_practice_paper(payload, {**tier, "candidate_extra_percent": 25}, cfg, client=client)
+
+    author = json.loads(client.requests[0]["messages"][1]["content"])
+    reviewer = json.loads(client.requests[1]["messages"][1]["content"])
+    assert (author["requested_question_count"], author["question_count"]) == (2, 3)
+    assert len(reviewer["paper"]["questions"]) == 2
+    assert len(client.requests) == 2
+    assert [question["stem"] for question in result["questions"]] == [question["stem"] for question in expected]
+    assert result["quality_report"]["selection"]["candidate_count"] == 2
+    assert result["quality_report"]["delivery_status"] == "COMPLETED"
+
+
+@pytest.mark.parametrize("returned_count", [1, 4])
+def test_first_round_pool_rejects_counts_outside_final_and_candidate_bounds(
+        payload, paper, tier, cfg, returned_count):
+    payload, paper = planned(payload, paper)
+    paper["questions"] = paper["questions"][:1] if returned_count == 1 else paper["questions"] * 2
+    client = FakeClient([response(json.dumps(paper))])
+
+    with pytest.raises(gen.PracticeGenerationError) as exc:
+        gen.generate_practice_paper(payload, {**tier, "candidate_extra_percent": 25}, cfg, client=client)
+
+    report = exc.value.quality_report
+    assert {issue["code"] for issue in report["initial_candidate_issues"]} == {"PRACTICE_OUTPUT_COUNT_MISMATCH"}
+    assert report["selection"]["reviewed_count"] == 0
+    assert len(client.requests) == 1
+
+
 def test_unassigned_chapter_uses_same_normalization_as_planner(payload, paper):
     payload["topics"][0]["chapter"] = ""
     payload["blueprint"] = build_blueprint(payload["topics"], 1, payload["question_types"])

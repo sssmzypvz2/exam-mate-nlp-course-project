@@ -1,0 +1,8 @@
+{
+  "call": 3,
+  "prompt_tokens": 2787,
+  "completion_tokens": 647,
+  "status": "RESPONDED",
+  "elapsed_seconds": 15.344,
+  "finish_reason": "stop"
+}
