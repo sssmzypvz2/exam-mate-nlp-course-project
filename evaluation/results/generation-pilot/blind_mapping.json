@@ -1,0 +1,282 @@
+[
+  {
+    "item_id": "Q001",
+    "method": "exam_mate",
+    "course": "net",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q002",
+    "method": "direct",
+    "course": "net",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q003",
+    "method": "direct",
+    "course": "db",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q004",
+    "method": "sparse_rag",
+    "course": "net",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q005",
+    "method": "sparse_rag",
+    "course": "db",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q006",
+    "method": "direct",
+    "course": "ds",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q007",
+    "method": "direct",
+    "course": "net",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q008",
+    "method": "sparse_rag",
+    "course": "ds",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q009",
+    "method": "sparse_rag",
+    "course": "ds",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q010",
+    "method": "sparse_rag",
+    "course": "db",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q011",
+    "method": "direct",
+    "course": "net",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q012",
+    "method": "direct",
+    "course": "ds",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q013",
+    "method": "sparse_rag",
+    "course": "net",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q014",
+    "method": "direct",
+    "course": "net",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q015",
+    "method": "sparse_rag",
+    "course": "db",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q016",
+    "method": "sparse_rag",
+    "course": "net",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q017",
+    "method": "sparse_rag",
+    "course": "ds",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q018",
+    "method": "direct",
+    "course": "ds",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q019",
+    "method": "direct",
+    "course": "db",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q020",
+    "method": "sparse_rag",
+    "course": "db",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q021",
+    "method": "direct",
+    "course": "ds",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q022",
+    "method": "exam_mate",
+    "course": "net",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q023",
+    "method": "direct",
+    "course": "db",
+    "slot": 2,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q024",
+    "method": "sparse_rag",
+    "course": "net",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q025",
+    "method": "direct",
+    "course": "db",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q026",
+    "method": "sparse_rag",
+    "course": "ds",
+    "slot": 4,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q027",
+    "method": "exam_mate",
+    "course": "net",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  },
+  {
+    "item_id": "Q028",
+    "method": "exam_mate",
+    "course": "net",
+    "slot": 3,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  }
+]

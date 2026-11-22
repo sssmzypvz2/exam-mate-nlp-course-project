@@ -1,0 +1,8 @@
+{
+  "call": 2,
+  "prompt_tokens": null,
+  "completion_tokens": null,
+  "status": "FAILED",
+  "elapsed_seconds": 55.0,
+  "error_class": "APITimeoutError"
+}

@@ -1,0 +1,142 @@
+{
+  "method": "sparse_rag",
+  "course": "ds",
+  "requested_questions": 4,
+  "status": "BASELINE_RESPONSE",
+  "questions": [
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "关于二叉搜索树的中序遍历，下列说法正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "中序遍历结果为递减序列，因为先访问右子树"
+        },
+        {
+          "key": "B",
+          "text": "中序遍历按根、左子树、右子树顺序访问节点"
+        },
+        {
+          "key": "C",
+          "text": "中序遍历结果为递增序列，前提是该二叉树是无重复键的二叉搜索树"
+        },
+        {
+          "key": "D",
+          "text": "中序遍历仅适用于完全二叉树，不适用于一般二叉树"
+        }
+      ],
+      "topic_ids": [
+        "ds-c2-p2"
+      ],
+      "source_ids": [
+        "src-ds-c2-p2"
+      ],
+      "answer": "C",
+      "explanation": "依据资料，中序遍历按左子树、根、右子树顺序递归访问；对无重复键的二叉搜索树，该顺序恰好给出递增键序列。选项A、B顺序错误；选项D错误，中序遍历适用于任意二叉树。"
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "在无权图中，若需计算从起点到各可达顶点的最短路径（以边数计），应选用哪种算法？",
+      "options": [
+        {
+          "key": "A",
+          "text": "深度优先搜索（DFS）"
+        },
+        {
+          "key": "B",
+          "text": "使用邻接矩阵的 Floyd-Warshall 算法"
+        },
+        {
+          "key": "C",
+          "text": "广度优先搜索（BFS）"
+        },
+        {
+          "key": "D",
+          "text": "基于邻接表的拓扑排序"
+        }
+      ],
+      "topic_ids": [
+        "ds-c3-p3"
+      ],
+      "source_ids": [
+        "src-ds-c3-p3"
+      ],
+      "answer": "C",
+      "explanation": "资料明确指出：'无权图中，从起点求到各可达顶点所需边数的最小值可以使用 BFS'。BFS按层扩展，首次访问即为最短边数路径；DFS不保证最短；Floyd-Warshall适用于带权图且复杂度高；拓扑排序仅适用于有向无环图，且不解决最短边数问题。"
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "关于循环队列的实现，下列描述正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "队满条件是 front == rear，队空条件是 (rear + 1) % capacity == front"
+        },
+        {
+          "key": "B",
+          "text": "下标通过取模运算实现环绕，且预留一个空槽时，队满条件为 (rear + 1) % capacity == front"
+        },
+        {
+          "key": "C",
+          "text": "必须使用动态数组扩容，否则无法实现‘循环’语义"
+        },
+        {
+          "key": "D",
+          "text": "队空与队满均用 front == rear 判断，无需额外空间或标记"
+        }
+      ],
+      "topic_ids": [
+        "ds-c1-p5"
+      ],
+      "source_ids": [
+        "src-ds-c1-p5"
+      ],
+      "answer": "B",
+      "explanation": "资料指出：'循环队列的下标通过对容量取模来环绕。预留一个空槽时，尾指针前进一步等于首指针表示队满'，即 (rear + 1) % capacity == front。选项A混淆了队空/队满条件；选项C错误，循环性由取模实现，与是否动态扩容无关；选项D会导致空满二义性，故需预留空槽或额外标记。"
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "比较邻接矩阵与邻接表两种图的存储方式，以下说法正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "邻接矩阵空间复杂度为 O(V+E)，适合稀疏图；邻接表空间复杂度为 O(V²)，适合稠密图"
+        },
+        {
+          "key": "B",
+          "text": "邻接矩阵支持 O(1) 时间判断任意两顶点间是否存在边；邻接表枚举某顶点所有出边需遍历整个表"
+        },
+        {
+          "key": "C",
+          "text": "邻接矩阵检查边存在性需 O(V) 时间；邻接表总空间为 O(V+E)，且枚举某顶点出边只需遍历其对应链表"
+        },
+        {
+          "key": "D",
+          "text": "邻接矩阵空间复杂度为 O(V²)，可 O(1) 判断边存在性；邻接表总空间为 O(V+E)，枚举某顶点出边只需遍历其对应列表"
+        }
+      ],
+      "topic_ids": [
+        "ds-c3-p1",
+        "ds-c3-p2"
+      ],
+      "source_ids": [
+        "src-ds-c3-p1",
+        "src-ds-c3-p2"
+      ],
+      "answer": "D",
+      "explanation": "资料明确说明：邻接矩阵‘占 O(V²) 空间，检查指定两个顶点间是否存在一条边可以直接索引矩阵’（即 O(1)）；邻接表‘总空间为 O(V+E)，枚举某顶点的出边只需遍历对应列表’。选项A、C中复杂度描述颠倒；选项B后半句错误，邻接表枚举出边仅需遍历该顶点对应列表，非整个表。"
+    }
+  ],
+  "model": "qwen-plus-2025-12-01",
+  "calls": [
+    {
+      "call": 1,
+      "prompt_tokens": 968,
+      "completion_tokens": 1345,
+      "status": "RESPONDED",
+      "elapsed_seconds": 29.891,
+      "finish_reason": "stop"
+    }
+  ],
+  "elapsed_seconds": 29.906
+}

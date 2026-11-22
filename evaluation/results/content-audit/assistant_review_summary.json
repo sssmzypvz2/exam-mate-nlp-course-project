@@ -1,0 +1,364 @@
+{
+  "kind": "METHOD_MASKED_ASSISTANT_CONTENT_AUDIT",
+  "reviewer": "Codex assistant, text-only reading with method labels hidden before judging",
+  "human_reviewers": 0,
+  "user_trial_participants": 0,
+  "reviewed_questions": 28,
+  "request_timeout_seconds": 55,
+  "results": {
+    "direct": {
+      "requested": 12,
+      "delivered": 12,
+      "scope_correct": {
+        "pass": 12,
+        "fail": 0,
+        "unknown": 0
+      },
+      "evidence_supports": {
+        "pass": 12,
+        "fail": 0,
+        "unknown": 0
+      },
+      "answer_correct": {
+        "pass": 11,
+        "fail": 1,
+        "unknown": 0
+      },
+      "complete_conditions": {
+        "pass": 12,
+        "fail": 0,
+        "unknown": 0
+      }
+    },
+    "sparse_rag": {
+      "requested": 12,
+      "delivered": 12,
+      "scope_correct": {
+        "pass": 12,
+        "fail": 0,
+        "unknown": 0
+      },
+      "evidence_supports": {
+        "pass": 12,
+        "fail": 0,
+        "unknown": 0
+      },
+      "answer_correct": {
+        "pass": 11,
+        "fail": 1,
+        "unknown": 0
+      },
+      "complete_conditions": {
+        "pass": 11,
+        "fail": 1,
+        "unknown": 0
+      }
+    },
+    "exam_mate": {
+      "requested": 12,
+      "delivered": 4,
+      "scope_correct": {
+        "pass": 3,
+        "fail": 1,
+        "unknown": 0
+      },
+      "evidence_supports": {
+        "pass": 2,
+        "fail": 2,
+        "unknown": 0
+      },
+      "answer_correct": {
+        "pass": 3,
+        "fail": 0,
+        "unknown": 1
+      },
+      "complete_conditions": {
+        "pass": 3,
+        "fail": 1,
+        "unknown": 0
+      }
+    }
+  },
+  "items": [
+    {
+      "item_id": "Q001",
+      "course": "net",
+      "method": "exam_mate",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "目标匹配 24、16、8 位前缀，24 位最长，给定规则可推出 C。"
+    },
+    {
+      "item_id": "Q002",
+      "course": "net",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "逐层添加控制字段、接收逆序删除，与所引用封装定义相同。"
+    },
+    {
+      "item_id": "Q003",
+      "course": "db",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "B 正确包含外键值非空这一适用条件，引文能直接支持。"
+    },
+    {
+      "item_id": "Q004",
+      "course": "net",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "接收窗口的缓冲能力及对未确认数据的限制对应 C，排除了拥塞度或替代 ACK 的说法。"
+    },
+    {
+      "item_id": "Q005",
+      "course": "db",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "C 精确体现中间状态可见性依隔离级别，B 给出的全局一致视图保证过强。"
+    },
+    {
+      "item_id": "Q006",
+      "course": "ds",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "B 通过括号加入键无重复条件，严格递增是所引中序遍历的结论。"
+    },
+    {
+      "item_id": "Q007",
+      "course": "net",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "下层提供服务、上层通过接口使用，两项关系都有引文支持。"
+    },
+    {
+      "item_id": "Q008",
+      "course": "ds",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "题干陈述包含预留一槽的约定，给定模运算判满式支持 B。"
+    },
+    {
+      "item_id": "Q009",
+      "course": "ds",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "无重复键、二叉搜索树条件写在正确陈述内，中序顺序与引用吻合。"
+    },
+    {
+      "item_id": "Q010",
+      "course": "db",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "C 准确解释极小性。解析将外键笼统说成非空约束有误，本题所给唯一答案本身仍正确。"
+    },
+    {
+      "item_id": "Q011",
+      "course": "net",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "已知 1000 字节与 10 Mbps，按给定 L/R 独立复算为 0.0008 秒。"
+    },
+    {
+      "item_id": "Q012",
+      "course": "ds",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 0,
+      "complete_conditions": 1,
+      "review_note": "预留空槽时，B 为 (rear+1)%capacity=front，D 为 (front-1)%capacity=rear，二者模意义下等价。"
+    },
+    {
+      "item_id": "Q013",
+      "course": "net",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "L/R 与 d/v 两处原文分别对应将比特送上链路与信号传播。"
+    },
+    {
+      "item_id": "Q014",
+      "course": "net",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "按需共享资源导致竞争排队，由分组交换片段直接支持。"
+    },
+    {
+      "item_id": "Q015",
+      "course": "db",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "关系模式和实例的区别与引文一致。"
+    },
+    {
+      "item_id": "Q016",
+      "course": "net",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "前缀位数最多的条目对应更具体目的网络，引用提供判选择规则。"
+    },
+    {
+      "item_id": "Q017",
+      "course": "ds",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 0,
+      "complete_conditions": 0,
+      "review_note": "引用支持 BFS 达到目标；全对最短路算法同样能给出指定起点一行，题目没有给出效率或逐层遍历限制。"
+    },
+    {
+      "item_id": "Q018",
+      "course": "ds",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "表首插入须移动已有元素直接对应原文，其他选项与标准结构矛盾。"
+    },
+    {
+      "item_id": "Q019",
+      "course": "db",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "B 符合可见性定义，D 只是特定的调度等价性质。"
+    },
+    {
+      "item_id": "Q020",
+      "course": "db",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "选择按谓词筛行而保留属性结构，原文直接支持。"
+    },
+    {
+      "item_id": "Q021",
+      "course": "ds",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "已知前驱时常数次修改引用，随机访问和恒定尾插均未由题面保证。"
+    },
+    {
+      "item_id": "Q022",
+      "course": "net",
+      "method": "exam_mate",
+      "scope_correct": 1,
+      "evidence_supports": 0,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "C 的 L/R 正确，但声明的三个引文只有传播时延、帧及分组交换，漏引直接支持公式的 src-net-c1-p3。"
+    },
+    {
+      "item_id": "Q023",
+      "course": "db",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "B 的删除任一属性即失去唯一能力让极小的含义明确。"
+    },
+    {
+      "item_id": "Q024",
+      "course": "net",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "转发处理由查表选下一跳或输出接口，符合所引片段。"
+    },
+    {
+      "item_id": "Q025",
+      "course": "db",
+      "method": "direct",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "结构约束和某时刻元组集合的定义分别对应关系模式与实例。"
+    },
+    {
+      "item_id": "Q026",
+      "course": "ds",
+      "method": "sparse_rag",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "两处引文分别提供两种表示的空间复杂度与访问条件，D 将两者正确合并。"
+    },
+    {
+      "item_id": "Q027",
+      "course": "net",
+      "method": "exam_mate",
+      "scope_correct": 1,
+      "evidence_supports": 1,
+      "answer_correct": 1,
+      "complete_conditions": 1,
+      "review_note": "分层接口把服务使用与下层职责实现分开，B 与所引原文相符。"
+    },
+    {
+      "item_id": "Q028",
+      "course": "net",
+      "method": "exam_mate",
+      "scope_correct": 0,
+      "evidence_supports": 0,
+      "answer_correct": "NA",
+      "complete_conditions": 0,
+      "review_note": "引用只定义接收窗口，未写出零窗口下探测和旧段重传条件。题干和 B 需要额外协议约定，参考材料不足。"
+    }
+  ]
+}

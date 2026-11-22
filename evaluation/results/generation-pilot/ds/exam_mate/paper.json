@@ -1,0 +1,212 @@
+{
+  "method": "exam_mate",
+  "course": "ds",
+  "requested_questions": 4,
+  "status": "FAILED",
+  "questions": [],
+  "model": "qwen-plus-2025-12-01",
+  "error": "PRACTICE_PROVIDER_TIMEOUT",
+  "generator_report": {
+    "policy_version": 4,
+    "round": 1,
+    "max_repair_rounds": 1,
+    "accepted_count": 0,
+    "total": 4,
+    "issues": [
+      {
+        "question_index": 1,
+        "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ],
+        "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+      },
+      {
+        "question_index": 2,
+        "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ],
+        "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+      },
+      {
+        "question_index": 3,
+        "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ],
+        "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+      },
+      {
+        "question_index": 4,
+        "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ],
+        "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+      }
+    ],
+    "selection": {
+      "candidate_count": 5,
+      "reviewed_count": 0,
+      "rejected_count": 0,
+      "selected_count": 0,
+      "weak_model_recommended": false
+    },
+    "delivery_status": null,
+    "initial_candidate_issues": [
+      {
+        "question_index": 1,
+        "code": "PRACTICE_OUTPUT_COUNT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ]
+      },
+      {
+        "question_index": 2,
+        "code": "PRACTICE_OUTPUT_COUNT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ]
+      },
+      {
+        "question_index": 3,
+        "code": "PRACTICE_OUTPUT_COUNT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ]
+      },
+      {
+        "question_index": 4,
+        "code": "PRACTICE_OUTPUT_COUNT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ]
+      },
+      {
+        "question_index": 5,
+        "code": "PRACTICE_OUTPUT_COUNT_MISMATCH",
+        "categories": [
+          "FORMAT"
+        ]
+      }
+    ],
+    "scope_rejected_identities": [],
+    "events": [
+      {
+        "event": "GENERATION_STARTED",
+        "round": 0,
+        "stage": "GENERATION",
+        "accepted_count": 0
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 0,
+        "stage": null,
+        "accepted_count": 0,
+        "issues": [
+          {
+            "question_index": 1,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          },
+          {
+            "question_index": 2,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          },
+          {
+            "question_index": 3,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          },
+          {
+            "question_index": 4,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          }
+        ]
+      },
+      {
+        "event": "REPAIR_STARTED",
+        "round": 1,
+        "stage": "REPAIR_1",
+        "accepted_count": 0
+      }
+    ],
+    "usage": {
+      "calls": [
+        {
+          "stage": "GENERATION",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3247,
+          "completion_tokens": 1497,
+          "total_tokens": 4744,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.005592",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REPAIR_1",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 0,
+          "completion_tokens": 0,
+          "total_tokens": 0,
+          "reasoning_tokens": 0,
+          "usage_reported": false,
+          "estimated_cost_cny": null,
+          "cost_basis": "USAGE_NOT_REPORTED",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        }
+      ],
+      "request_count": 2,
+      "prompt_tokens": 3247,
+      "completion_tokens": 1497,
+      "total_tokens": 4744,
+      "reasoning_tokens": 0,
+      "estimated_cost_cny": null,
+      "billing_is_actual": false,
+      "cost_status": "UNKNOWN"
+    },
+    "last_error_code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH"
+  },
+  "calls": [
+    {
+      "call": 1,
+      "prompt_tokens": 3247,
+      "completion_tokens": 1497,
+      "status": "RESPONDED",
+      "elapsed_seconds": 33.375,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 2,
+      "prompt_tokens": null,
+      "completion_tokens": null,
+      "status": "FAILED",
+      "elapsed_seconds": 55.0,
+      "error_class": "APITimeoutError"
+    }
+  ],
+  "elapsed_seconds": 88.375
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "item_id": "Q001",
+    "method": "exam_mate",
+    "course": "ds",
+    "slot": 1,
+    "present": true,
+    "choice_format_valid": true,
+    "claimed_topics_in_gold_scope": true,
+    "source_id_ownership": true
+  }
+]

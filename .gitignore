@@ -1,0 +1,39 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.alipay*
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Dependencies and build products
+.venv/
+node_modules/
+dist/
+build/
+.cache/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.tsbuildinfo
+
+# Local runtime and private material
+data/
+uploads/
+pgdata/
+backups/
+local-config/
+private-feedback/
+*.log
+*.sqlite*
+*.dump
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

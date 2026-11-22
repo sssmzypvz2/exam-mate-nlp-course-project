@@ -1,0 +1,140 @@
+{
+  "method": "direct",
+  "course": "net",
+  "requested_questions": 4,
+  "status": "BASELINE_RESPONSE",
+  "questions": [
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "在分层网络体系结构中，关于下层与上层关系的描述，正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "上层直接控制下层的硬件操作，无需通过接口"
+        },
+        {
+          "key": "B",
+          "text": "下层向上层提供服务，上层通过明确定义的接口使用该服务"
+        },
+        {
+          "key": "C",
+          "text": "上下层之间可随意交换任意格式的数据，无需协议约束"
+        },
+        {
+          "key": "D",
+          "text": "同层实体之间不通信，仅依赖下层完成所有数据传递"
+        }
+      ],
+      "topic_ids": [
+        "net-c1-p1"
+      ],
+      "source_ids": [
+        "src-net-c1-p1"
+      ],
+      "answer": "B",
+      "explanation": "依据授权资料 'net-c1-p1'：'下层提供服务，上层通过接口使用服务；同层实体按协议交换信息'。选项B准确复现该定义；A、C、D均违背分层设计原则（如接口抽象、协议约束、对等实体通信）。"
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "关于封装（encapsulation）过程，以下说法正确的是：",
+      "options": [
+        {
+          "key": "A",
+          "text": "封装只发生在物理层，为比特流添加电压编码"
+        },
+        {
+          "key": "B",
+          "text": "发送方沿协议栈向下时逐层添加控制字段，接收方逆序检查并移除"
+        },
+        {
+          "key": "C",
+          "text": "封装是应用层将用户数据直接打包成IP分组的过程"
+        },
+        {
+          "key": "D",
+          "text": "封装过程中各层添加的字段内容完全相同，仅用于冗余校验"
+        }
+      ],
+      "topic_ids": [
+        "net-c1-p2"
+      ],
+      "source_ids": [
+        "src-net-c1-p2"
+      ],
+      "answer": "B",
+      "explanation": "依据授权资料 'net-c1-p2'：'发送数据沿协议栈向下时增加各层控制字段，接收方逆序检查并移除对应字段'。选项B为原文直述；A错误（封装跨多层，非仅物理层）；C错误（需经传输层、网络层等逐层封装）；D错误（各层字段功能不同，如端口、IP地址、MAC地址等）。"
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "某链路速率为10 Mbps，需传输一个长度为1000字节的数据块。忽略其他时延，其传输时延为：",
+      "options": [
+        {
+          "key": "A",
+          "text": "0.0001 秒"
+        },
+        {
+          "key": "B",
+          "text": "0.0008 秒"
+        },
+        {
+          "key": "C",
+          "text": "0.001 秒"
+        },
+        {
+          "key": "D",
+          "text": "0.008 秒"
+        }
+      ],
+      "topic_ids": [
+        "net-c1-p3"
+      ],
+      "source_ids": [
+        "src-net-c1-p3"
+      ],
+      "answer": "B",
+      "explanation": "依据授权资料 'net-c1-p3'：传输时延 = L/R，其中L为数据长度（bit），R为链路速率（bit/s）。1000字节 = 8000 bit，R = 10 Mbps = 10×10⁶ bit/s，故时延 = 8000 / (10×10⁶) = 0.0008 秒。选项B正确；其余计算错误（如未换算字节为比特、单位混淆）。"
+    },
+    {
+      "type": "SINGLE_CHOICE",
+      "stem": "在分组交换网络中，多个通信流共享同一链路时，分组可能因资源竞争而在路由器中等待发送，这种现象主要体现了分组交换的哪一特征？",
+      "options": [
+        {
+          "key": "A",
+          "text": "面向连接的虚电路机制"
+        },
+        {
+          "key": "B",
+          "text": "分组独立路由导致路径不可预测"
+        },
+        {
+          "key": "C",
+          "text": "按需共享链路，分组可能在节点排队"
+        },
+        {
+          "key": "D",
+          "text": "必须依赖全局同步时钟协调转发"
+        }
+      ],
+      "topic_ids": [
+        "net-ref-p4"
+      ],
+      "source_ids": [
+        "src-net-ref-p4"
+      ],
+      "answer": "C",
+      "explanation": "依据授权资料 'net-ref-p4'：'分组交换使多个通信流按需共享链路，分组可能因竞争而在节点排队'。选项C为原文核心表述；A错误（分组交换可无连接）；B虽属事实但非本题所指‘排队’现象的直接原因；D为编造，分组交换无需全局时钟。"
+    }
+  ],
+  "model": "qwen-plus-2025-12-01",
+  "calls": [
+    {
+      "call": 1,
+      "prompt_tokens": 1409,
+      "completion_tokens": 1211,
+      "status": "RESPONDED",
+      "elapsed_seconds": 27.047,
+      "finish_reason": "stop"
+    }
+  ],
+  "elapsed_seconds": 27.047
+}

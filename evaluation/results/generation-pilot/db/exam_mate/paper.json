@@ -1,0 +1,177 @@
+{
+  "method": "exam_mate",
+  "course": "db",
+  "requested_questions": 4,
+  "status": "FAILED",
+  "questions": [],
+  "model": "qwen-plus-2025-12-01",
+  "error": "PRACTICE_REPAIR_BUDGET_EXHAUSTED",
+  "generator_report": {
+    "policy_version": 4,
+    "round": 1,
+    "max_repair_rounds": 1,
+    "accepted_count": 3,
+    "total": 4,
+    "issues": [
+      {
+        "question_index": 4,
+        "code": "PRACTICE_OUTPUT_DUPLICATE_QUESTION",
+        "categories": [
+          "DUPLICATE"
+        ]
+      }
+    ],
+    "selection": {
+      "candidate_count": 5,
+      "reviewed_count": 5,
+      "rejected_count": 0,
+      "selected_count": 3,
+      "weak_model_recommended": false
+    },
+    "delivery_status": null,
+    "initial_candidate_issues": [],
+    "scope_rejected_identities": [],
+    "events": [
+      {
+        "event": "GENERATION_STARTED",
+        "round": 0,
+        "stage": "GENERATION",
+        "accepted_count": 0
+      },
+      {
+        "event": "REVIEW_STARTED",
+        "round": 0,
+        "stage": "REVIEW",
+        "accepted_count": 0
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 0,
+        "stage": null,
+        "accepted_count": 3,
+        "issues": [
+          {
+            "question_index": 4,
+            "code": "PRACTICE_OUTPUT_BLUEPRINT_MISMATCH",
+            "categories": [
+              "FORMAT"
+            ],
+            "reason": "本题位尚缺符合指定章节、知识点及题型的候选，请按命题计划补题。"
+          }
+        ]
+      },
+      {
+        "event": "REPAIR_STARTED",
+        "round": 1,
+        "stage": "REPAIR_1",
+        "accepted_count": 3
+      },
+      {
+        "event": "QUALITY_UPDATED",
+        "round": 1,
+        "stage": null,
+        "accepted_count": 3,
+        "issues": [
+          {
+            "question_index": 4,
+            "code": "PRACTICE_OUTPUT_DUPLICATE_QUESTION",
+            "categories": [
+              "DUPLICATE"
+            ]
+          }
+        ]
+      },
+      {
+        "event": "EXHAUSTED",
+        "round": 1,
+        "stage": null,
+        "accepted_count": 3
+      }
+    ],
+    "usage": {
+      "calls": [
+        {
+          "stage": "GENERATION",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 2706,
+          "completion_tokens": 1965,
+          "total_tokens": 4671,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.006095",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REVIEW",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 3771,
+          "completion_tokens": 941,
+          "total_tokens": 4712,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.004899",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        },
+        {
+          "stage": "REPAIR_1",
+          "model": "qwen-plus-2025-12-01",
+          "thinking": false,
+          "prompt_tokens": 2750,
+          "completion_tokens": 379,
+          "total_tokens": 3129,
+          "reasoning_tokens": 0,
+          "usage_reported": true,
+          "estimated_cost_cny": "0.002958",
+          "cost_basis": "PUBLIC_LIST_PRICE_ESTIMATE",
+          "price_checked_at": "2026-10-17",
+          "billing_is_actual": false,
+          "price_source": "https://help.aliyun.com/zh/model-studio/model-pricing"
+        }
+      ],
+      "request_count": 3,
+      "prompt_tokens": 9227,
+      "completion_tokens": 3285,
+      "total_tokens": 12512,
+      "reasoning_tokens": 0,
+      "estimated_cost_cny": "0.013952",
+      "billing_is_actual": false,
+      "cost_status": "ESTIMATED"
+    },
+    "last_error_code": "PRACTICE_OUTPUT_DUPLICATE_QUESTION"
+  },
+  "calls": [
+    {
+      "call": 1,
+      "prompt_tokens": 2706,
+      "completion_tokens": 1965,
+      "status": "RESPONDED",
+      "elapsed_seconds": 43.625,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 2,
+      "prompt_tokens": 3771,
+      "completion_tokens": 941,
+      "status": "RESPONDED",
+      "elapsed_seconds": 21.171,
+      "finish_reason": "stop"
+    },
+    {
+      "call": 3,
+      "prompt_tokens": 2750,
+      "completion_tokens": 379,
+      "status": "RESPONDED",
+      "elapsed_seconds": 8.735,
+      "finish_reason": "stop"
+    }
+  ],
+  "elapsed_seconds": 73.547
+}

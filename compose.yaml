@@ -1,0 +1,72 @@
+x-backend: &backend
+  build: ./document-analyzer
+  env_file: .env
+  environment:
+    DATABASE_URL: "postgresql+psycopg://analyzer:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@db:5432/analyzer"
+    UPLOAD_DIR: /data/uploads
+    ACCOUNT_AUTH_ENABLED: "true"
+    REGISTRATION_ENABLED: "true"
+    WEB_ALLOWED_ORIGINS: "http://127.0.0.1:${HOST_PORT:-5180},http://localhost:${HOST_PORT:-5180}"
+    WEB_PUBLIC_URL: "http://127.0.0.1:${HOST_PORT:-5180}"
+    WEB_COOKIE_SECURE: "false"
+    PAYMENT_MODE: TRIAL
+    PAYMENT_PRODUCTION_ENABLED: "false"
+
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: analyzer
+      POSTGRES_PASSWORD: "${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}"
+      POSTGRES_DB: analyzer
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: [CMD-SHELL, "pg_isready -U analyzer -d analyzer"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  init:
+    <<: *backend
+    command: [python, -m, app.init_db]
+    depends_on:
+      db:
+        condition: service_healthy
+
+  api:
+    <<: *backend
+    restart: unless-stopped
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  worker:
+    <<: *backend
+    command: [python, -m, app.worker]
+    restart: unless-stopped
+    volumes:
+      - uploads:/data/uploads
+    depends_on:
+      init:
+        condition: service_completed_successfully
+
+  frontend:
+    build: ./course-frontend
+    ports:
+      - "127.0.0.1:${HOST_PORT:-5180}:80"
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+
+volumes:
+  postgres_data:
+  uploads:

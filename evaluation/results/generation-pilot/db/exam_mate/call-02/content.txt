@@ -1,0 +1,54 @@
+{
+  "checks": [
+    {
+      "question_index": 1,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "C",
+      "reason": "题干考查关系模式定义，授权资料src-db-c1-p1明确定义'关系模式描述关系名、属性和约束。关系实例是某时刻符合该模式的元组集合。'选项C完全匹配；A混淆模式与实例；B遗漏约束且未提属性结构完整性；D错误主张模式动态可变——而模式是静态结构定义。所有判断与资料一致。"
+    },
+    {
+      "question_index": 2,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "D",
+      "reason": "题干考查候选键的极小性，src-db-c1-p2明确定义'候选键是具有唯一标识能力的极小属性集。极小指删去任一组成属性后不再能唯一标识元组。'D项严格复现该定义。A错误：{A,C}未必唯一（无依据）；B错误：若{A,B}是候选键，则{A}不能唯一标识（否则{A}才是更小候选键），违反极小性；C错误：超集非极小，故不是候选键。逻辑与资料完全一致。"
+    },
+    {
+      "question_index": 3,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "A",
+      "reason": "题干考查外键语义，src-db-c1-p3明确'外键建立引用约束，其非空值应引用目标关系中匹配的受约束键值。'A项插入非空外键值'D05'而被引用表D中不存在，直接违反该约束，在所有标准外键实现中均被禁止。B合法（扩充参照表）；C允许（NULL不触发引用检查）；D是否禁止取决于ON DELETE策略，题干未指定，故不‘一定’禁止。结论与资料及关系数据库标准语义一致。"
+    },
+    {
+      "question_index": 4,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "C",
+      "reason": "题干考查选择与投影运算的性质及可交换性。src-db-c1-p4指出选择'不因此删除关系模式中的属性'；src-db-c1-p5指出投影在集合语义下'相同的结果元组只保留一份'。C项正确指出：选择依赖A属性，投影后A丢失，故σ_{A>5}无法作用于π_{B,C}(R)，顺序不可交换。A错误（不可交换）；B错误（投影自动去重）；D错误（关系代数无内置排序）。所有判断与资料定义及关系代数基本原理一致。"
+    },
+    {
+      "question_index": 5,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查事务ACID三属性的问题域对应。src-db-c2-p1（原子性）强调'全部生效或全部不生效，部分失败需撤销'→对应'部分失败回滚'；src-db-c2-p3（持久性）要求'提交后结果在故障和恢复后仍保留'→对应'提交后数据丢失'；src-db-ref-p4（隔离性）约束'同时执行的事务能看到哪些中间状态'→对应'并发执行的中间态可见性'。B项三项精准匹配；A/C/D均将属性与无关机制（如死锁、语法错误、网络延迟）错误绑定，不符授权资料。"
+    }
+  ]
+}

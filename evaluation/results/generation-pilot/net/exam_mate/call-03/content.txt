@@ -1,0 +1,44 @@
+{
+  "checks": [
+    {
+      "question_index": 1,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "题干考查分层模型中上下层关系，引文'src-net-c1-p1'明确指出'下层提供服务，上层通过接口使用服务'，选项B完全对应；A错在混淆职责，C错在忽略协议约束（引文强调'同层实体按协议交换信息'），D错在否定层间交互（与引文矛盾）。"
+    },
+    {
+      "question_index": 2,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "C",
+      "reason": "192.168.45.100匹配所有三条前缀：/24（192.168.45.0–192.168.45.255）、/16（192.168.0.0–192.168.255.255）、/8（192.0.0.0–192.255.255.255）；引文'src-net-c2-p2'规定'最长前缀匹配选中前缀位数最多的那条'，24>16>8，故选①；A错误理解为最大覆盖，B/D无依据。"
+    },
+    {
+      "question_index": 3,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "B",
+      "reason": "引文'src-net-c3-p1'定义接收窗口用于'限制发送方向接收方发送过多尚未确认的数据'，rwnd=0即禁止新数据发送；TCP规范允许重传未确认段以保障可靠性，B准确反映该行为；A/C/D均违背TCP流量控制机制与连接状态管理原则。"
+    },
+    {
+      "question_index": 4,
+      "verdict": "PASS",
+      "conditions_sufficient": true,
+      "answer_correct": true,
+      "solution_consistent": true,
+      "scope_supported": true,
+      "recomputed_answer": "C",
+      "reason": "题干明确限定'与帧的比特长度L直接相关'；引文'src-net-c1-p3'定义传输时延为L/R，含L；'src-net-c1-p4'定义传播时延为d/v，不含L；排队时延（supplement）和处理时延均未被授权资料建模为L的函数；C唯一满足条件且与引文一致。"
+    }
+  ]
+}

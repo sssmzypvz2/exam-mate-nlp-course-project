@@ -1,0 +1,91 @@
+\documentclass[11pt]{article}
+\usepackage[final]{acl}
+\usepackage{times}
+\usepackage{latexsym}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage{graphicx}
+
+\title{Exam Mate: Evidence-Guided Course Scope Clarification\\and Practice Question Generation}
+\author{Yutong Cai \\
+  Shanghai Jiao Tong University \\
+  Natural Language Processing Course Project}
+
+\input{measured-results.tex}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+Exam Mate is an interactive study system that turns heterogeneous course materials into a traceable teaching-scope outline and a practice paper. A language model extracts candidate topics and supporting passages. The system records source information and asks broad chapter questions before resolving consequential exceptions. A versioned scope snapshot, chapter-level allocation, and evidence windows constrain generation. We evaluate clarification under a fixed answer budget and compare question construction against direct prompting and retrieval-augmented prompting. \AbstractResult{} The software and evaluation assets support repeatable inspection of the workflow.
+\end{abstract}
+
+\section{Introduction}
+Students preparing for a university exam often have slides, notes, and textbook excerpts that cover different material. A topic mentioned only in a textbook is a useful candidate for review, but its presence provides weak evidence of classroom coverage. Asking about every extracted topic adds interaction overhead. Giving an unfiltered document directly to a generator can produce an exercise beyond what was taught, and a plausible answer does not show which source supports it.
+
+Exam Mate addresses the practical task of estimating \emph{teaching scope} from available material and explicit user inputs. The system presents unresolved items rather than guessing the official exam scope. Its contribution is an implemented workflow integrating source-grounded extraction, editable clarification decisions, and scope-constrained generation. The experimental questions are whether chapter-level questions resolve more topics for the same number of recorded answers and whether explicit constraints improve the support and scope compliance of the generated questions.
+
+\section{Related Work}
+Retrieval-augmented generation uses external passages to ground language-model generation \citep{lewis2020rag}. Exam Mate uses source locations to read the evidence for approved topics, and the comparison includes a generic retrieval baseline. Reading-comprehension question generation turns supplied text into questions about that text \citep{du2017ask}. In our workflow, clarification questions instead acquire facts about classroom coverage, while practice questions assess the learner's understanding of the approved content. The evaluation distinguishes grounding from answer quality, following the decomposition of retrieval-augmented evaluation in \citet{es2024ragas}.
+
+\section{System}
+\paragraph{User workflow.} A student creates a course and uploads PDF slides, presentations, or images with source labels. The interface displays progress during analysis. The student responds to prioritised scope questions and can inspect citations, correct a choice, or pause. The outline shows explicit decisions, derived scope, conflicts, and unknown topics. A student may then choose the question count, types, and difficulty, generate a practice paper, and submit answers.
+
+\paragraph{Architecture.} A React client sends authenticated requests to a FastAPI service. PostgreSQL stores course-level state, source passages, evidence links, job states, and papers. An independent worker handles long-running extraction, planning, and generation. Original files reside in a separate upload store. The worker uses an OpenAI-compatible language model interface, with deployment configuration for extraction, embeddings, and optional OCR. Figure~\ref{fig:flow} summarises the data transformations.
+
+\begin{figure}[t]
+\centering
+\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Stage & Durable output \\
+\midrule
+Parse and label sources & Page-located text chunks \\
+Extract and validate & Topics linked to quotations \\
+Clarify scope & Decisions, derived coverage \\
+Freeze and allocate & Versioned per-question slots \\
+Generate and verify & Paper, evidence, answer key \\
+\bottomrule
+\end{tabular}
+\caption{Core stages of the workflow. A paper uses a frozen scope snapshot and evidence that can be traced to its sources.}
+\label{fig:flow}
+\end{figure}
+
+\section{NLP Methods}
+\paragraph{Evidence-grounded extraction.}
+Files are parsed into bounded text chunks with page or slide metadata. Image-based text can be recovered by OCR. The extraction prompt requests a structured record with a topic name, chapter, excerpt, and content role such as definition, exercise, mention, or explicit omission. The application checks quoted evidence against the input and uses course-scoped normalised names and explicit aliases. A reference-book hit remains a candidate unless classroom evidence or a user decision supports inclusion. The system keeps extraction quality separate from confidence in a scope decision.
+
+\paragraph{Chapter-first clarification.}
+The planner groups candidate topics by chapter and uses evidence coverage, unresolved boundaries, and conflict signals when choosing a batch. The user can confirm a chapter boundary and then address exceptions. A chapter response creates a derived range declaration, with explicit topic decisions taking priority. A later conflicting source marks the decision for inspection and preserves its history. The application accepts explicit uncertainty and lets the user stop with a partly resolved outline. The planner uses heuristics and structured model output, with a limit of twenty questions per model batch.
+
+\paragraph{Scope-constrained generation.}
+The system freezes eligible topics and excludes unknown, conflicting, and unsupported items by default. It allocates requested slots across eligible chapters and question types before assembling detailed context. Each slot has up to three candidate topics, with a global limit of sixty detailed topics. The evidence reader joins each candidate to passages from the same course, document, and established location. The model receives a compact overview across chapters and bounded excerpts for assigned slots. Extra candidates allow the verifier to keep accepted questions and repair missing slots. Typed checks validate structure, citation references, and slot requirements. Semantic review helps screen errors and can still miss incorrect reasoning.
+
+\paragraph{Worked example.}
+In the bundled data-structures example, the tree lecture supports binary trees and traversal. A separate textbook excerpt describes red-black trees. The latter remains unresolved until there is suitable evidence or an explicit answer. If a student marks the item as untaught and subsequently uploads a teaching slide on it, the system retains the earlier decision and raises a conflict. A paper generated before resolution can use the supported traversal material while leaving the disputed topic outside its eligible set.
+
+\section{Evaluation}
+\subsection{Fixed-budget clarification}
+All strategies receive the same initial topic and chapter inventory in author-created cases. A ground-truth response policy supplies the known chapter and topic decisions. Each chapter-level or topic-level response consumes one unit of budget. A mixed chapter requires a partial response with explicit boundaries when available. We count correct newly resolved topics, incorrect assignments, and topics left unresolved after the same number of responses. This is a simulated interaction using a fixed oracle. It isolates the question strategy and does not measure how students interpret the interface. \ScopeSetup{}
+
+\ScopeResults{}
+
+\subsection{Practice question construction}
+\GenerationSetup{}
+
+\GenerationResults{}
+
+\subsection{Software verification and user study}
+\EngineeringResults{}
+
+The user study is scheduled separately. Participants will receive the same provided teaching slides and textbook excerpt and complete a short workflow in a trial instance. The protocol records completion with or without help, perceived clarity, approximate stage durations, and one concrete obstacle. The planned study has at least three real participants. The current paper reports the engineering and controlled evaluation outcomes available at this stage. User observations and any corresponding retest are pending.
+
+\section{Limitations}
+Author-created materials provide clear labels and reproducibility, with narrower variation than authentic course material. Oracle decisions simplify the cognitive load of choosing among answer options. A limited question sample and deterministic scoring capture only selected properties of educational quality. Evidence references can be valid while a question or answer still misrepresents a passage. OCR errors, absent slides, and ambiguous classroom boundaries can reduce coverage. The system exposes the source and undecided topics so the student can revise their outline.
+
+\section{Conclusion}
+Exam Mate turns source records and student feedback into an editable course outline and uses a versioned snapshot of that outline during practice generation. \ConclusionResult{} The released code and cases make the evaluated behaviors repeatable. The planned user trial will complement controlled measurement with observations of the full study workflow.
+
+\bibliography{references}
+\end{document}

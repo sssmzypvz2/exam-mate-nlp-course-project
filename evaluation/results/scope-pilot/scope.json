@@ -1,0 +1,984 @@
+{
+  "kind": "RULE_POLICY_REPLAY_ON_SYNTHETIC_DATA",
+  "candidate_dataset_sha256": "9c9f08588e0a7103714bffc7244845b6e9bf44649b413e9612562d04c41678a1",
+  "cases": [
+    {
+      "course": "ds",
+      "policy": "pointwise",
+      "budget": 10,
+      "trace": [
+        {
+          "kind": "ASK_TOPIC",
+          "target": "顺序表",
+          "reply": "TAUGHT",
+          "answers": 1,
+          "correct_resolved": 1,
+          "wrong_resolved": 0,
+          "unresolved": 15,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.166667
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "单链表",
+          "reply": "TAUGHT",
+          "answers": 2,
+          "correct_resolved": 2,
+          "wrong_resolved": 0,
+          "unresolved": 14,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.307692
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "栈",
+          "reply": "TAUGHT",
+          "answers": 3,
+          "correct_resolved": 3,
+          "wrong_resolved": 0,
+          "unresolved": 13,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.428571
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "队列",
+          "reply": "TAUGHT",
+          "answers": 4,
+          "correct_resolved": 4,
+          "wrong_resolved": 0,
+          "unresolved": 12,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.533333
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "循环队列",
+          "reply": "TAUGHT",
+          "answers": 5,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.625
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "二叉树",
+          "reply": "TAUGHT",
+          "answers": 6,
+          "correct_resolved": 6,
+          "wrong_resolved": 0,
+          "unresolved": 10,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.705882
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "中序遍历",
+          "reply": "TAUGHT",
+          "answers": 7,
+          "correct_resolved": 7,
+          "wrong_resolved": 0,
+          "unresolved": 9,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.777778
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "二叉堆",
+          "reply": "NOT_TAUGHT",
+          "answers": 8,
+          "correct_resolved": 8,
+          "wrong_resolved": 0,
+          "unresolved": 8,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.777778
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "字典树",
+          "reply": "NOT_TAUGHT",
+          "answers": 9,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.777778
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "邻接矩阵",
+          "reply": "TAUGHT",
+          "answers": 10,
+          "correct_resolved": 10,
+          "wrong_resolved": 0,
+          "unresolved": 6,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.842105
+        }
+      ],
+      "checkpoints": {
+        "0": {
+          "answers": 0,
+          "correct_resolved": 0,
+          "wrong_resolved": 0,
+          "unresolved": 16,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.0
+        },
+        "3": {
+          "answers": 3,
+          "correct_resolved": 3,
+          "wrong_resolved": 0,
+          "unresolved": 13,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.428571
+        },
+        "5": {
+          "answers": 5,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.625
+        },
+        "10": {
+          "answers": 10,
+          "correct_resolved": 10,
+          "wrong_resolved": 0,
+          "unresolved": 6,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.842105
+        }
+      },
+      "final_predictions": {
+        "ds-c1-p1": "TAUGHT",
+        "ds-c1-p2": "TAUGHT",
+        "ds-c1-p3": "TAUGHT",
+        "ds-c1-p4": "TAUGHT",
+        "ds-c1-p5": "TAUGHT",
+        "ds-c2-p1": "TAUGHT",
+        "ds-c2-p2": "TAUGHT",
+        "ds-c2-p3": "NOT_TAUGHT",
+        "ds-c2-p4": "NOT_TAUGHT",
+        "ds-c3-p1": "TAUGHT",
+        "ds-c3-p2": "UNSURE",
+        "ds-c3-p3": "UNSURE",
+        "ds-ref-p1": "UNSURE",
+        "ds-ref-p2": "UNSURE",
+        "ds-ref-p3": "UNSURE",
+        "ds-ref-p4": "UNSURE"
+      }
+    },
+    {
+      "course": "ds",
+      "policy": "chapter_first",
+      "budget": 10,
+      "trace": [
+        {
+          "kind": "ASK_SCOPE",
+          "target": "线性结构",
+          "reply": {
+            "coverage": "ALL"
+          },
+          "answers": 1,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.625
+        },
+        {
+          "kind": "ASK_SCOPE",
+          "target": "树",
+          "reply": {
+            "coverage": "PARTIAL",
+            "cutoff_position": 2
+          },
+          "answers": 2,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.777778
+        },
+        {
+          "kind": "ASK_SCOPE",
+          "target": "图",
+          "reply": {
+            "coverage": "ALL"
+          },
+          "answers": 3,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "中序遍历",
+          "reply": "TAUGHT",
+          "answers": 4,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "二叉树",
+          "reply": "TAUGHT",
+          "answers": 5,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "二叉堆",
+          "reply": "NOT_TAUGHT",
+          "answers": 6,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        }
+      ],
+      "checkpoints": {
+        "0": {
+          "answers": 0,
+          "correct_resolved": 0,
+          "wrong_resolved": 0,
+          "unresolved": 16,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.0
+        },
+        "3": {
+          "answers": 3,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        },
+        "5": {
+          "answers": 5,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        },
+        "10": {
+          "answers": 6,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.952381
+        }
+      },
+      "final_predictions": {
+        "ds-c1-p1": "TAUGHT",
+        "ds-c1-p2": "TAUGHT",
+        "ds-c1-p3": "TAUGHT",
+        "ds-c1-p4": "TAUGHT",
+        "ds-c1-p5": "TAUGHT",
+        "ds-c2-p1": "TAUGHT",
+        "ds-c2-p2": "TAUGHT",
+        "ds-c2-p3": "NOT_TAUGHT",
+        "ds-c2-p4": "NOT_TAUGHT",
+        "ds-c3-p1": "TAUGHT",
+        "ds-c3-p2": "TAUGHT",
+        "ds-c3-p3": "TAUGHT",
+        "ds-ref-p1": "UNSURE",
+        "ds-ref-p2": "UNSURE",
+        "ds-ref-p3": "UNSURE",
+        "ds-ref-p4": "UNSURE"
+      }
+    },
+    {
+      "course": "net",
+      "policy": "pointwise",
+      "budget": 10,
+      "trace": [
+        {
+          "kind": "ASK_TOPIC",
+          "target": "网络分层",
+          "reply": "TAUGHT",
+          "answers": 1,
+          "correct_resolved": 1,
+          "wrong_resolved": 0,
+          "unresolved": 15,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.2
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "封装",
+          "reply": "TAUGHT",
+          "answers": 2,
+          "correct_resolved": 2,
+          "wrong_resolved": 0,
+          "unresolved": 14,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.363636
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "传输时延",
+          "reply": "TAUGHT",
+          "answers": 3,
+          "correct_resolved": 3,
+          "wrong_resolved": 0,
+          "unresolved": 13,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.5
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "传播时延",
+          "reply": "TAUGHT",
+          "answers": 4,
+          "correct_resolved": 4,
+          "wrong_resolved": 0,
+          "unresolved": 12,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.615385
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "帧",
+          "reply": "TAUGHT",
+          "answers": 5,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.714286
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "IP 转发",
+          "reply": "TAUGHT",
+          "answers": 6,
+          "correct_resolved": 6,
+          "wrong_resolved": 0,
+          "unresolved": 10,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.8
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "最长前缀匹配",
+          "reply": "TAUGHT",
+          "answers": 7,
+          "correct_resolved": 7,
+          "wrong_resolved": 0,
+          "unresolved": 9,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "距离向量路由",
+          "reply": "NOT_TAUGHT",
+          "answers": 8,
+          "correct_resolved": 8,
+          "wrong_resolved": 0,
+          "unresolved": 8,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "链路状态路由",
+          "reply": "NOT_TAUGHT",
+          "answers": 9,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "TCP 流量控制",
+          "reply": "TAUGHT",
+          "answers": 10,
+          "correct_resolved": 10,
+          "wrong_resolved": 0,
+          "unresolved": 6,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.941176
+        }
+      ],
+      "checkpoints": {
+        "0": {
+          "answers": 0,
+          "correct_resolved": 0,
+          "wrong_resolved": 0,
+          "unresolved": 16,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.0
+        },
+        "3": {
+          "answers": 3,
+          "correct_resolved": 3,
+          "wrong_resolved": 0,
+          "unresolved": 13,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.5
+        },
+        "5": {
+          "answers": 5,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.714286
+        },
+        "10": {
+          "answers": 10,
+          "correct_resolved": 10,
+          "wrong_resolved": 0,
+          "unresolved": 6,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.941176
+        }
+      },
+      "final_predictions": {
+        "net-c1-p1": "TAUGHT",
+        "net-c1-p2": "TAUGHT",
+        "net-c1-p3": "TAUGHT",
+        "net-c1-p4": "TAUGHT",
+        "net-c1-p5": "TAUGHT",
+        "net-c2-p1": "TAUGHT",
+        "net-c2-p2": "TAUGHT",
+        "net-c2-p3": "NOT_TAUGHT",
+        "net-c2-p4": "NOT_TAUGHT",
+        "net-c3-p1": "TAUGHT",
+        "net-c3-p2": "UNSURE",
+        "net-c3-p3": "UNSURE",
+        "net-ref-p1": "UNSURE",
+        "net-ref-p2": "UNSURE",
+        "net-ref-p3": "UNSURE",
+        "net-ref-p4": "UNSURE"
+      }
+    },
+    {
+      "course": "net",
+      "policy": "chapter_first",
+      "budget": 10,
+      "trace": [
+        {
+          "kind": "ASK_SCOPE",
+          "target": "分层与接入",
+          "reply": {
+            "coverage": "ALL"
+          },
+          "answers": 1,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.714286
+        },
+        {
+          "kind": "ASK_SCOPE",
+          "target": "网络层",
+          "reply": {
+            "coverage": "PARTIAL",
+            "cutoff_position": 2
+          },
+          "answers": 2,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_SCOPE",
+          "target": "传输层补充",
+          "reply": {
+            "coverage": "UNSURE"
+          },
+          "answers": 3,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "最长前缀匹配",
+          "reply": "TAUGHT",
+          "answers": 4,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "IP 转发",
+          "reply": "TAUGHT",
+          "answers": 5,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "距离向量路由",
+          "reply": "NOT_TAUGHT",
+          "answers": 6,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        }
+      ],
+      "checkpoints": {
+        "0": {
+          "answers": 0,
+          "correct_resolved": 0,
+          "wrong_resolved": 0,
+          "unresolved": 16,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.0
+        },
+        "3": {
+          "answers": 3,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        "5": {
+          "answers": 5,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        },
+        "10": {
+          "answers": 6,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 14,
+          "positive_class_f1": 0.875
+        }
+      },
+      "final_predictions": {
+        "net-c1-p1": "TAUGHT",
+        "net-c1-p2": "TAUGHT",
+        "net-c1-p3": "TAUGHT",
+        "net-c1-p4": "TAUGHT",
+        "net-c1-p5": "TAUGHT",
+        "net-c2-p1": "TAUGHT",
+        "net-c2-p2": "TAUGHT",
+        "net-c2-p3": "NOT_TAUGHT",
+        "net-c2-p4": "NOT_TAUGHT",
+        "net-c3-p1": "UNSURE",
+        "net-c3-p2": "UNSURE",
+        "net-c3-p3": "UNSURE",
+        "net-ref-p1": "UNSURE",
+        "net-ref-p2": "UNSURE",
+        "net-ref-p3": "UNSURE",
+        "net-ref-p4": "UNSURE"
+      }
+    },
+    {
+      "course": "db",
+      "policy": "pointwise",
+      "budget": 10,
+      "trace": [
+        {
+          "kind": "ASK_TOPIC",
+          "target": "关系模式",
+          "reply": "TAUGHT",
+          "answers": 1,
+          "correct_resolved": 1,
+          "wrong_resolved": 0,
+          "unresolved": 15,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.222222
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "候选键",
+          "reply": "TAUGHT",
+          "answers": 2,
+          "correct_resolved": 2,
+          "wrong_resolved": 0,
+          "unresolved": 14,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.4
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "外键",
+          "reply": "TAUGHT",
+          "answers": 3,
+          "correct_resolved": 3,
+          "wrong_resolved": 0,
+          "unresolved": 13,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.545455
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "选择运算",
+          "reply": "TAUGHT",
+          "answers": 4,
+          "correct_resolved": 4,
+          "wrong_resolved": 0,
+          "unresolved": 12,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.666667
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "投影运算",
+          "reply": "TAUGHT",
+          "answers": 5,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.769231
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "原子性",
+          "reply": "TAUGHT",
+          "answers": 6,
+          "correct_resolved": 6,
+          "wrong_resolved": 0,
+          "unresolved": 10,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.857143
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "可串行化",
+          "reply": "NOT_TAUGHT",
+          "answers": 7,
+          "correct_resolved": 7,
+          "wrong_resolved": 0,
+          "unresolved": 9,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.857143
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "持久性",
+          "reply": "TAUGHT",
+          "answers": 8,
+          "correct_resolved": 8,
+          "wrong_resolved": 0,
+          "unresolved": 8,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "两阶段锁",
+          "reply": "NOT_TAUGHT",
+          "answers": 9,
+          "correct_resolved": 9,
+          "wrong_resolved": 0,
+          "unresolved": 7,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "B+ 树叶节点",
+          "reply": "NOT_TAUGHT",
+          "answers": 10,
+          "correct_resolved": 10,
+          "wrong_resolved": 0,
+          "unresolved": 6,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        }
+      ],
+      "checkpoints": {
+        "0": {
+          "answers": 0,
+          "correct_resolved": 0,
+          "wrong_resolved": 0,
+          "unresolved": 16,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.0
+        },
+        "3": {
+          "answers": 3,
+          "correct_resolved": 3,
+          "wrong_resolved": 0,
+          "unresolved": 13,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.545455
+        },
+        "5": {
+          "answers": 5,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.769231
+        },
+        "10": {
+          "answers": 10,
+          "correct_resolved": 10,
+          "wrong_resolved": 0,
+          "unresolved": 6,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        }
+      },
+      "final_predictions": {
+        "db-c1-p1": "TAUGHT",
+        "db-c1-p2": "TAUGHT",
+        "db-c1-p3": "TAUGHT",
+        "db-c1-p4": "TAUGHT",
+        "db-c1-p5": "TAUGHT",
+        "db-c2-p1": "TAUGHT",
+        "db-c2-p2": "NOT_TAUGHT",
+        "db-c2-p3": "TAUGHT",
+        "db-c2-p4": "NOT_TAUGHT",
+        "db-c3-p1": "NOT_TAUGHT",
+        "db-c3-p2": "UNSURE",
+        "db-c3-p3": "UNSURE",
+        "db-ref-p1": "UNSURE",
+        "db-ref-p2": "UNSURE",
+        "db-ref-p3": "UNSURE",
+        "db-ref-p4": "UNSURE"
+      }
+    },
+    {
+      "course": "db",
+      "policy": "chapter_first",
+      "budget": 10,
+      "trace": [
+        {
+          "kind": "ASK_SCOPE",
+          "target": "关系模型",
+          "reply": {
+            "coverage": "ALL"
+          },
+          "answers": 1,
+          "correct_resolved": 5,
+          "wrong_resolved": 0,
+          "unresolved": 11,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.769231
+        },
+        {
+          "kind": "ASK_SCOPE",
+          "target": "事务入门",
+          "reply": {
+            "coverage": "PARTIAL",
+            "cutoff_position": 3,
+            "exceptions": [
+              2
+            ]
+          },
+          "answers": 2,
+          "correct_resolved": 8,
+          "wrong_resolved": 0,
+          "unresolved": 8,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        {
+          "kind": "ASK_SCOPE",
+          "target": "索引附录",
+          "reply": {
+            "coverage": "NONE"
+          },
+          "answers": 3,
+          "correct_resolved": 11,
+          "wrong_resolved": 0,
+          "unresolved": 5,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "可串行化",
+          "reply": "NOT_TAUGHT",
+          "answers": 4,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "持久性",
+          "reply": "TAUGHT",
+          "answers": 5,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        {
+          "kind": "ASK_TOPIC",
+          "target": "两阶段锁",
+          "reply": "NOT_TAUGHT",
+          "answers": 6,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        }
+      ],
+      "checkpoints": {
+        "0": {
+          "answers": 0,
+          "correct_resolved": 0,
+          "wrong_resolved": 0,
+          "unresolved": 16,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.0
+        },
+        "3": {
+          "answers": 3,
+          "correct_resolved": 11,
+          "wrong_resolved": 0,
+          "unresolved": 5,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        "5": {
+          "answers": 5,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        },
+        "10": {
+          "answers": 6,
+          "correct_resolved": 12,
+          "wrong_resolved": 0,
+          "unresolved": 4,
+          "topic_count": 16,
+          "known_gold_count": 15,
+          "positive_class_f1": 0.933333
+        }
+      },
+      "final_predictions": {
+        "db-c1-p1": "TAUGHT",
+        "db-c1-p2": "TAUGHT",
+        "db-c1-p3": "TAUGHT",
+        "db-c1-p4": "TAUGHT",
+        "db-c1-p5": "TAUGHT",
+        "db-c2-p1": "TAUGHT",
+        "db-c2-p2": "NOT_TAUGHT",
+        "db-c2-p3": "TAUGHT",
+        "db-c2-p4": "NOT_TAUGHT",
+        "db-c3-p1": "NOT_TAUGHT",
+        "db-c3-p2": "NOT_TAUGHT",
+        "db-c3-p3": "NOT_TAUGHT",
+        "db-ref-p1": "UNSURE",
+        "db-ref-p2": "UNSURE",
+        "db-ref-p3": "UNSURE",
+        "db-ref-p4": "UNSURE"
+      }
+    }
+  ]
+}
